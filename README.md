@@ -18,7 +18,7 @@
 
 ## About
 
-I am a second-year Computer Science undergraduate at **FAST-NUCES** (CGPA: **3.75/4.0**), specializing in competitive programming and full-stack software engineering. I'm passionate about algorithmic problem-solving and building robust, scalable applications.
+I am a third-year Computer Science undergraduate at **FAST-NUCES** (CGPA: **3.75/4.0**), specializing in competitive programming and full-stack software engineering. I'm passionate about algorithmic problem-solving and building robust, scalable applications.
 
 - 🥈 **ICPC Silver Medalist** & **5th Place Finisher** in Pakistan's Regional Programming Contest.
 - 🏗️ **Full Stack & ML**: Building production-grade web applications with modern architectures and exploring machine learning.
@@ -47,66 +47,6 @@ I am a second-year Computer Science undergraduate at **FAST-NUCES** (CGPA: **3.7
 <img src="https://skillicons.dev/icons?i=docker,azure,git,github" />
 
 </div>
-
-<br/>
-
-## Featured projects
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🚗 <a href="https://github.com/HuzaifaAhmedBari/Ride-Board">Ride-Board</a></h3>
-      <p>Scheduled carpooling web application featuring real-time seat booking, map-based ride creation, group chats, and automated ride lifecycle.</p>
-      <img src="https://img.shields.io/badge/React-6f42c1?style=flat-square&logo=react&logoColor=white" alt="React"/>
-      <img src="https://img.shields.io/badge/Node.js-6f42c1?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-      <img src="https://img.shields.io/badge/PostgreSQL-6f42c1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-      <br/><br/>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📈 <a href="https://github.com/HuzaifaAhmedBari/Micathon-Finance">Micathon-Finance</a></h3>
-      <p>Financial and inventory management platform for retail (HisaabPro). Features Facebook Prophet ML model revenue forecasting with client-side fallback.</p>
-      <img src="https://img.shields.io/badge/JavaScript-6f42c1?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"/>
-      <img src="https://img.shields.io/badge/Node.js-6f42c1?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-      <img src="https://img.shields.io/badge/Prophet_ML-6f42c1?style=flat-square&logo=facebook&logoColor=white" alt="Prophet ML"/>
-      <br/><br/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔍 <a href="https://github.com/HuzaifaAhmedBari/Automated-Resume-Screening">AI Resume Screening</a></h3>
-      <p>AI candidate screening system using Logistic Regression, TF-IDF vectorization, and cosine similarity ranking to evaluate and match resumes.</p>
-      <img src="https://img.shields.io/badge/Python-6f42c1?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-      <img src="https://img.shields.io/badge/scikit--learn-6f42c1?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
-      <img src="https://img.shields.io/badge/Streamlit-6f42c1?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
-      <br/><br/>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💻 <a href="https://github.com/HuzaifaAhmedBari/Competitive-Programming">Competitive Programming</a></h3>
-      <p>Curated C++ repository of solved algorithmic challenges and custom templates for Codeforces, LeetCode, and regional programming contests.</p>
-      <img src="https://img.shields.io/badge/C%2B%2B-6f42c1?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
-      <img src="https://img.shields.io/badge/Algorithms-6f42c1?style=flat-square&logo=gitbook&logoColor=white" alt="Algorithms"/>
-      <img src="https://img.shields.io/badge/Templates-6f42c1?style=flat-square&logo=markdown&logoColor=white" alt="Templates"/>
-      <br/><br/>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-## Current Focus
-
-```ts
-export const huzaifa = {
-  role: "Full Stack Developer & Competitive Programmer",
-  education: "BS Computer Science @ FAST-NUCES (CGPA: 3.75)",
-
-  solving: "Data Structures & Algorithms (ICPC Silver Medalist)",
-  building: "Scalable Full Stack & ML Applications",
-  learning: ["React", "Typescript", "Next.js", "Docker", "Machine Learning", "System Design"],
-
-  goal: "ICPC World Finalist"
-} as const;
-```
 
 <br/>
 
