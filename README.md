@@ -22,13 +22,13 @@ FAST-NUCES Karachi &thinsp;·&thinsp; CS&nbsp;’28 &thinsp;·&thinsp; 3.75&nbsp
 ### Selected work
 
 <img src="./profile/judge.svg" width="19" align="absmiddle" alt=""> **[CodeJudge](https://huzaifabari-portfolio.vercel.app/#projects)** `Node.js` `Redis` `Docker`  
-The Node.js API queues submissions in Redis using BullMQ. Workers run test cases in Isolate and retry the submission in Docker if the runner fails.
+A programming contest platform that runs submissions against test cases in isolation. Workers compile each submission once and reuse the executable across tests. The Node.js API queues submissions in Redis using BullMQ. Workers run test cases in Isolate and retry the submission in Docker if the runner fails.
 
 <img src="./profile/scene.svg" width="19" align="absmiddle" alt=""> **[SceneOn](https://github.com/HuzaifaAhmedBari/SceneOn)** `TypeScript` `React`  
-The TypeScript planner matches Karachi venues to private budgets and availability. The React UI updates each guest’s share when they skip a stop.
+Plan a night out in Karachi without asking friends to share their budgets. SceneOn compares private replies, checks prices and splits the bill by stop. The TypeScript planner matches Karachi venues to private budgets and availability. The React UI updates each guest’s share when they skip a stop.
 
 <img src="./profile/library.svg" width="19" align="absmiddle" alt=""> **[Templates Library](https://github.com/HuzaifaAhmedBari/Competitive-Programming-Templates)** `C++`  
-I keep C++ implementations of Fenwick trees, Dinic’s algorithm and KMP as both source files and VS Code snippets.
+A maintained library of my Competitive Programming Templates and Macros present in C++ and Json for quick snippets retrieval.
 
 <p align="center">
   <a href="https://huzaifabari-portfolio.vercel.app/#skills">
