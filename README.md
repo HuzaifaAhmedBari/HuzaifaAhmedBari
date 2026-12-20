@@ -1,73 +1,49 @@
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:6f42c1&height=220&section=header&text=Huzaifa%20Ahmed%20Bari&fontSize=48&fontColor=C792EA&fontAlignY=38&desc=Software%20Engineer%20%7C%20Competitive%20Programmer%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
-
-<a href="#">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=C792EA&center=true&vCenter=true&width=650&lines=Full+stack+developer+%E2%80%94+React+%2F+Node+%2F+PostgreSQL;Competitive+programmer;BS+Computer+Science+%40+FAST-NUCES" alt="Typing SVG" />
+<a href="https://huzaifabari-portfolio.vercel.app/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./profile/switch.webp">
+    <img align="right" width="21%" src="https://wsrv.nl/?url=https://raw.githubusercontent.com/HuzaifaAhmedBari/HuzaifaAhmedBari/main/switch.gif&amp;n=-1&amp;output=gif&amp;default=https://huzaifabari-portfolio.vercel.app/switch.webp&amp;maxage=1d" alt="Mechanical keyboard switch">
+  </picture>
 </a>
 
-<br/>
+<img src="./profile/wordmark.svg" width="62%" alt="Huzaifa Ahmed Bari">
 
-<a href="https://linkedin.com/in/huzaifa-ahmed-bari"><img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"/></a>&nbsp;&nbsp;
-<a href="https://huzaifabari-portfolio.vercel.app"><img src="https://skillicons.dev/icons?i=vercel" width="40" alt="Portfolio"/></a>&nbsp;&nbsp;
-<a href="https://codeforces.com/profile/Huzaifa_Ahmed_Bari"><img src="https://img.shields.io/badge/Codeforces-6f42c1?style=for-the-badge&logo=codeforces&logoColor=white" height="32" alt="Codeforces"/></a>&nbsp;&nbsp;
-<a href="https://leetcode.com/dyno_huzaifa"><img src="https://img.shields.io/badge/LeetCode-6f42c1?style=for-the-badge&logo=leetcode&logoColor=white" height="32" alt="LeetCode"/></a>
+**Software Engineer & Competitive&nbsp;Programmer**
 
-</div>
+FAST-NUCES Karachi &thinsp;·&thinsp; CS&nbsp;’28 &thinsp;·&thinsp; 3.75&nbsp;CGPA  
+**[ICPC Regional Silver Medalist](https://huzaifabari-portfolio.vercel.app/#achievements)** &thinsp;·&thinsp; **5th&nbsp;in&nbsp;Pakistan** with Team&nbsp;Maqsad<br clear="right">
 
-<br/>
+<p align="center">
+  <a href="https://huzaifabari-portfolio.vercel.app/"><picture><source media="(min-width: 560px)" srcset="./profile/portfolio.svg"><img src="./profile/portfolio-sm.svg" alt="Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/huzaifa-ahmed-bari/"><picture><source media="(min-width: 560px)" srcset="./profile/linkedin.svg"><img src="./profile/linkedin-sm.svg" alt="LinkedIn"></picture></a>
+  <a href="https://huzaifabari-portfolio.vercel.app/Huzaifa-Ahmed-Bari-Resume.pdf"><picture><source media="(min-width: 560px)" srcset="./profile/resume.svg"><img src="./profile/resume-sm.svg" alt="Résumé"></picture></a>
+  <a href="mailto:huzaifa.ahmed.bari10@gmail.com"><picture><source media="(min-width: 560px)" srcset="./profile/email.svg"><img src="./profile/email-sm.svg" alt="Email"></picture></a>
+</p>
 
-## About
+### Selected work
 
-I am a third-year Computer Science undergraduate at **FAST-NUCES** (CGPA: **3.75/4.0**), specializing in competitive programming and full-stack software engineering. I'm passionate about algorithmic problem-solving and building robust, scalable applications.
+<img src="./profile/judge.svg" width="19" align="absmiddle" alt=""> **[CodeJudge](https://huzaifabari-portfolio.vercel.app/#projects)** `Node.js` `Redis` `Docker`  
+The Node.js API queues submissions in Redis using BullMQ. Workers run test cases in Isolate and retry the submission in Docker if the runner fails.
 
-- 🥈 **ICPC Silver Medalist** & **5th Place Finisher** in Pakistan's Regional Programming Contest.
-- 🏗️ **Full Stack & ML**: Building production-grade web applications with modern architectures and exploring machine learning.
-- 🤝 Open to collaborating on serious engineering projects and algorithmic challenges.
+<img src="./profile/scene.svg" width="19" align="absmiddle" alt=""> **[SceneOn](https://github.com/HuzaifaAhmedBari/SceneOn)** `TypeScript` `React`  
+The TypeScript planner matches Karachi venues to private budgets and availability. The React UI updates each guest’s share when they skip a stop.
 
-<br/>
+<img src="./profile/library.svg" width="19" align="absmiddle" alt=""> **[Templates Library](https://github.com/HuzaifaAhmedBari/Competitive-Programming-Templates)** `C++`  
+I keep C++ implementations of Fenwick trees, Dinic’s algorithm and KMP as both source files and VS Code snippets.
 
-## Tech stack
+<p align="center">
+  <a href="https://huzaifabari-portfolio.vercel.app/#skills">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./profile/keyboard-still.webp">
+      <img src="./profile/keyboard.webp" width="600" alt="C++, Python, JavaScript, TypeScript, SQL, PostgreSQL, Redis, HTML, CSS, React, Next.js, Tailwind, Three.js, Vite, Node.js, Express, Supabase, Docker, Azure, Git and GitHub">
+    </picture>
+  </a>
+</p>
 
-<div align="center">
+<h4 align="center">Competitive programming</h4>
 
-**Languages**
-<br/>
-<img src="https://skillicons.dev/icons?i=cpp,py,js,ts" /><br/>
-
-**Frontend**
-<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" /><br/>
-
-**Backend & Data**
-<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres" /><br/>
-
-**Tooling**
-<br/>
-<img src="https://skillicons.dev/icons?i=docker,azure,git,github" />
-
-</div>
-
-<br/>
-
-## Connect
-
-<div align="center">
-<a href="https://linkedin.com/in/huzaifa-ahmed-bari">
-  <img src="https://img.shields.io/badge/LinkedIn-6f42c1?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://huzaifabari-portfolio.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-6f42c1?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="mailto:huzaifa.ahmed.bari10@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-6f42c1?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://codeforces.com/profile/Huzaifa_Ahmed_Bari">
-  <img src="https://img.shields.io/badge/Codeforces-6f42c1?style=for-the-badge&logo=codeforces&logoColor=white" />
-</a>
-<a href="https://leetcode.com/dyno_huzaifa">
-  <img src="https://img.shields.io/badge/LeetCode-6f42c1?style=for-the-badge&logo=leetcode&logoColor=white" />
-</a>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6f42c1,100:0D1117&height=120&section=footer" width="100%"/>
+<p align="center">
+  <a href="https://codeforces.com/profile/Huzaifa_Ahmed_Bari"><picture><source media="(min-width: 560px)" srcset="./profile/codeforces.svg"><img src="./profile/codeforces-sm.svg" alt="Codeforces"></picture></a>
+  <a href="https://leetcode.com/u/Dyno_Huzaifa/"><picture><source media="(min-width: 560px)" srcset="./profile/leetcode.svg"><img src="./profile/leetcode-sm.svg" alt="LeetCode"></picture></a>
+  <a href="https://github.com/HuzaifaAhmedBari/Competitive-Programming"><picture><source media="(min-width: 560px)" srcset="./profile/solutions.svg"><img src="./profile/solutions-sm.svg" alt="Solutions"></picture></a>
+  <a href="https://github.com/HuzaifaAhmedBari/Competitive-Programming-Templates"><picture><source media="(min-width: 560px)" srcset="./profile/templates.svg"><img src="./profile/templates-sm.svg" alt="Templates"></picture></a>
+</p>
